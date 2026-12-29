@@ -1,50 +1,94 @@
 
-# Projet Sudoku - Version 1.0
+# Projet Sudoku – Solveur automatique
 
-## Présentation
+## 1. Présentation du projet
 
-Ce projet est un solveur de Sudoku développé en Python.
+Ce projet consiste à développer un solveur automatique de Sudoku en Python.
 
-Il utilise un algorithme de retour sur trace amélioré
-(Backtracking) avec l'heuristique MRV.
+L'objectif est de résoudre une grille de Sudoku 9×9 en utilisant un algorithme de retour sur trace (*Backtracking*), amélioré par l'heuristique MRV (*Minimum Remaining Values*).
 
-## Fonctionnalités
+## 2. Technologies utilisées
 
-- Représentation d'une grille sous forme de liste de listes.
-- Vérification des règles du Sudoku.
-- Affichage dans la console.
-- Résolution automatique.
-- Sélection de la case ayant le moins de candidats.
-- Comptage des appels récursifs.
+- **Langage :** Python 3
+- **Gestion de versions :** Git
+- **Hébergement du code :** GitHub
 
-## Architecture
+## 3. Récupération du projet
 
-- grille.py : représentation et validation.
-- affichage.py : affichage de la grille.
-- solveurs/retour_trace.py : algorithme de résolution.
-- main.py : programme principal.
-- tests.py : tests automatiques.
+Pour récupérer le projet sur son ordinateur, ouvrir un terminal et exécuter :
 
-## Installation
+```bash
+git clone https://github.com/sb09adam/projet_sudoku.git
+```
 
-Python 3 doit être installé.
+Entrer ensuite dans le dossier :
 
-Aucune bibliothèque externe n'est nécessaire.
+```bash
+cd projet_sudoku
+```
 
-## Utilisation
+## 4. Organisation des fichiers
 
-Pour lancer le solveur :
+```text
+projet_sudoku/
+│
+├── affichage.py
+├── grille.py
+├── main.py
+├── test.py
+├── README.md
+├── CARNET_DE_BORD.md
+│
+└── solveur/
+    ├── __init__.py
+    └── retour_trace.py
+```
 
-    python main.py
+## 5. Lancement du programme
 
-Pour lancer les tests :
+### Étape 1 : Ouvrir un terminal
 
-    python tests.py
+Ouvrir le dossier du projet dans un terminal (CMD ou PowerShell).
 
-## Convention
+### Étape 2 : Se placer dans le dossier du projet
 
-Le chiffre 0 représente une case vide.
+```bash
+cd chemin/vers/projet_sudoku
+```
 
-## Version
+### Étape 3 : Lancer le solveur
 
-V1.0
+Exécuter la commande :
+
+```bash
+python main.py
+```
+
+Le programme affiche la grille initiale, lance la résolution et affiche la grille complétée ainsi que le nombre d'appels récursifs.
+
+## 6. Exécution des tests
+
+Pour vérifier le fonctionnement du programme, exécuter :
+
+```bash
+python test.py
+```
+
+Les tests permettent de vérifier le comportement du solveur et la validité des solutions obtenues.
+
+## 7. Principe algorithmique
+
+Le solveur utilise deux mécanismes complémentaires :
+
+- **Backtracking :** le programme essaie une valeur dans une case vide. Si cette valeur conduit à une impasse, il revient en arrière et essaie une autre possibilité.
+- **MRV :** le programme choisit en priorité la case vide qui possède le moins de candidats possibles.
+
+Cette combinaison permet de limiter les essais inutiles et d'améliorer l'efficacité de la résolution.
+
+## 8. Gestion des versions
+
+Le projet est suivi avec Git et hébergé sur GitHub.
+
+La version stable 1.0 est identifiée par le tag `v1.0`.
+
+Dépôt GitHub : https://github.com/sb09adam/projet_sudoku
