@@ -1,5 +1,5 @@
 
-# Projet Sudoku – Solveur automatique
+# Projet Sudoku – Solveur automatique - NSI
 
 ## 1. Présentation du projet
 
@@ -24,7 +24,7 @@ git clone https://github.com/sb09adam/projet_sudoku.git
 Entrer ensuite dans le dossier :
 
 ```bash
-cd projet_sudoku
+cd projet_sudoku 
 ```
 
 ## 4. Organisation des fichiers
